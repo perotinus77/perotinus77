@@ -10,6 +10,8 @@ My coding projects are born directly out of my daily compositional and teaching 
 	• 📖 [Step-by-Step User Tutorial (EN / PL)](https://github.com/perotinus77/MuseScore-Realtime/blob/midi-realtime-4.7/TUTORIAL.md)
 	• 🎬 [YouTube Video Demos](https://www.youtube.com/playlist?list=PLJSbCDOMgwpY)
 
+• [PartialsLab](https://github.com/perotinus77/PartialsLab) - a desktop tool for spectral analysis, editing, and resynthesis of sound inspired by SPEAR and sinusoidal partial modeling. It loads audio files, tracks and edits sinusoidal partials, resynthesizes audio, and exports results to audio and structured data formats.
+
 🌍 Open-Source Localization & Music Technology
 
 • Polish Translator / Contributor: MuseScore, Frescobaldi (LilyPond editor), GNU Solfege, and Denemo.
