@@ -19,7 +19,7 @@ My coding projects are born directly out of my daily compositional and teaching 
 
 🎼 Selected Compositional & Artistic Highlights
 
-• Selected Works: Stabat Mater (premiered at Pomeranian Philharmonic in Bydgoszcz with Capella Bydgostiensis & UKW Choir), Dialogues for Two Percussionists and Orchestra (recorded with Progress Chamber Orchestra), Flashes (Rozbłyski) (recommended by ISCM Polish Section for World Music Days), REM Suite (premiered with NeoQuartet & Dominik Bukowski), and Synergy (for percussion duo).
+• Selected Works: Stabat Mater (premiered at Pomeranian Philharmonic in Bydgoszcz with Capella Bydgostiensis & UKW Choir), Dialogues for Two Percussionists and Orchestra (recorded with Progress Chamber Orchestra), Flashes (Rozbłyski) (recommended by ISCM Polish Section for World Music Days), REM Suite (premiered with NeoQuartet & Szymon Łukowski & Dominik Bukowski), and Synergy (for percussion duo).
 • Leadership & Festivals: President of the Kuyavian-Pomeranian Branch of the Polish Composers' Union (ZKP) and co-founder/organizer of the NOWA MUZYKA Contemporary Music Festival in Bydgoszcz.
 • Honors: Meritorious for Polish Culture (Zasłużony dla Kultury Polskiej) honorary badge awarded by the Minister of Culture and National Heritage (2016).
 
